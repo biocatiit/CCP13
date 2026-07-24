@@ -1,0 +1,20 @@
+name: ccp13-dev
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.11
+  - compilers
+  - make
+  - cmake
+  - ninja
+  - pytest>=8
+  - pytest-cov
+  - hypothesis
+  - hatchling
+  - ruff
+  - mypy
+  - build
+  - twine
+  - pip

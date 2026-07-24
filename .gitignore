@@ -1,0 +1,30 @@
+# Legacy compiler products
+*.o
+*.a
+*.so
+*.mod
+*.exe
+FDSCALE.LOG
+FD2BSL.LOG
+FTOREC.LOG
+LSQINT.LOG
+DRAGON.OUT
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+dist/
+
+# CCP13 Python build and local/private data
+ccp13-python/build/
+ccp13-python/.venv/
+ccp13-python/tests/data/private/
+ccp13-python/comparison-reports/
+

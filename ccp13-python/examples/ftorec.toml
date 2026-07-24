@@ -1,0 +1,12 @@
+[ftorec]
+distance = 6000.0
+centre_x = 32.5
+centre_y = 32.5
+wavelength = 1.488
+bins_r = 64
+bins_z = 64
+coordinate_mode = "cartesian"
+mapping_mode = "average"
+d_min = 0.0005
+d_max = 0.014
+

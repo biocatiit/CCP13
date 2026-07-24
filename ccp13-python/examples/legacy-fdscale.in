@@ -1,0 +1,9 @@
+files
+synthetic.int
+synthetic-2.int
+
+merge
+fortran-merged.int
+sigma scale 0 output 0
+run
+

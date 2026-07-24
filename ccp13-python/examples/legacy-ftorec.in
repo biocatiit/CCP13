@@ -1,0 +1,14 @@
+cartesian
+average
+wave 1.488
+limit dmin 0.0005 dmax 0.014
+centre 32.5 32.5
+distance 6000
+bins 64 64
+run
+A01000.IMG
+1
+1 64 1 64
+A02000.RZ1
+FTOREC synthetic output
+Generated reference case

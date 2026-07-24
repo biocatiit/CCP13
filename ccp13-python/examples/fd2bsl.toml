@@ -1,0 +1,5 @@
+[fd2bsl]
+pixels = 128
+sigma_cutoff = 1.5
+radius_min = 0.0
+

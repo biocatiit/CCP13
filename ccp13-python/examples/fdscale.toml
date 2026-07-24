@@ -1,0 +1,7 @@
+[fdscale]
+method = "common"
+bins = 1
+sigma_scale = 3.0
+sigma_output = 1.5
+merge = true
+

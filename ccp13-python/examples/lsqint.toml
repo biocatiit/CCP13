@@ -1,0 +1,16 @@
+[lsqint]
+mode = "bragg"
+cell = [413.87, 413.87, 408.16, 90.0, 90.0, 120.0]
+radial_width = 1.5
+axial_width = 1.5
+background = "none"
+solver = "least_squares"
+nonnegative = true
+
+[[lsqint.reflections]]
+h = 1
+k = 0
+layer = 2
+radius = 0.004
+multiplicity = 1
+

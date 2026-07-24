@@ -1,0 +1,9 @@
+file
+merged.int
+pixels 128
+sigma 0
+limits 0.0 0.03
+run
+L01000.BSL
+FD2BSL synthetic output
+Generated reference case

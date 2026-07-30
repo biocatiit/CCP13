@@ -13,6 +13,7 @@ authors = [{name = "CCP13 contributors"}]
 dependencies = [
   "numpy>=1.26",
   "scipy>=1.11",
+  "tifffile>=2023.7.10",
 ]
 
 [project.optional-dependencies]

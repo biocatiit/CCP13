@@ -128,6 +128,33 @@ ccp13 fd2bsl --config examples/fd2bsl.toml merged.int A03000.BSL
 FDSCALE writes a JSON scale report beside its output. LSQINT writes its log,
 calculated image, and background beside the intensity output.
 
+### Convert TIFF images to BSL
+
+The TIFF converter accepts a grayscale `.tif`/`.tiff` image or image stack and
+writes a BSL ASCII header plus its associated float32 binary file:
+
+```bash
+python scripts/tif_to_bsl.py detector.tif A01000.IMG
+```
+
+For the output header `A01000.IMG`, the default BSL binary name is
+`A01001.IMG`. Multi-page or volume TIFF series become BSL frames. TIFF sample
+values are preserved when converted to float32; RGB, palette, and other
+multi-sample images must first be converted to grayscale.
+
+Use `--series N` to select a TIFF series, `--title1` and `--title2` to set the
+two BSL title lines, and `--byte-order big` when a big-endian binary is needed:
+
+```bash
+python scripts/tif_to_bsl.py detector.tiff A01000.IMG \
+  --series 0 \
+  --title1 "Detector image" \
+  --title2 "Sample 42" \
+  --byte-order little
+```
+
+Run `python scripts/tif_to_bsl.py --help` for the complete command reference.
+
 ### Python API
 
 ```python
